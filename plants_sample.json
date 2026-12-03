@@ -1,0 +1,250 @@
+{
+  "nursery": {
+    "name": "Sri Satyadeva Nursery",
+    "location": "Kadiyapulanka, Rajahmundry, Andhra Pradesh",
+    "phone": "+91 98480 42190"
+  },
+  "plants": [
+    {
+      "id": "PLT-01",
+      "name": "Areca Palm",
+      "category": "Ornamental Palm",
+      "sunlight": "shade",
+      "cost_price": 85,
+      "selling_price": 150,
+      "margin_pct": 43.3,
+      "stock_qty": 320,
+      "age_days": 14
+    },
+    {
+      "id": "PLT-02",
+      "name": "Bougainvillea",
+      "category": "Flowering Climber",
+      "sunlight": "full_sun",
+      "cost_price": 55,
+      "selling_price": 120,
+      "margin_pct": 54.2,
+      "stock_qty": 95,
+      "age_days": 28
+    },
+    {
+      "id": "PLT-03",
+      "name": "Mango Graft (Banganapalli)",
+      "category": "Fruit Graft",
+      "sunlight": "full_sun",
+      "cost_price": 110,
+      "selling_price": 220,
+      "margin_pct": 50.0,
+      "stock_qty": 140,
+      "age_days": 12
+    },
+    {
+      "id": "PLT-04",
+      "name": "Snake Plant",
+      "category": "Indoor Air Purifier",
+      "sunlight": "indoor",
+      "cost_price": 75,
+      "selling_price": 180,
+      "margin_pct": 58.3,
+      "stock_qty": 240,
+      "age_days": 10
+    },
+    {
+      "id": "PLT-05",
+      "name": "Peace Lily",
+      "category": "Indoor Flowering",
+      "sunlight": "indoor",
+      "cost_price": 95,
+      "selling_price": 210,
+      "margin_pct": 54.8,
+      "stock_qty": 145,
+      "age_days": 11
+    },
+    {
+      "id": "PLT-06",
+      "name": "Marigold (African Orange)",
+      "category": "Seasonal Flowering",
+      "sunlight": "full_sun",
+      "cost_price": 14,
+      "selling_price": 35,
+      "margin_pct": 60.0,
+      "stock_qty": 180,
+      "age_days": 22
+    },
+    {
+      "id": "PLT-07",
+      "name": "Hibiscus (Desi Red)",
+      "category": "Flowering Shrub",
+      "sunlight": "full_sun",
+      "cost_price": 45,
+      "selling_price": 95,
+      "margin_pct": 52.6,
+      "stock_qty": 75,
+      "age_days": 24
+    },
+    {
+      "id": "PLT-08",
+      "name": "Tecoma (Yellow Bells)",
+      "category": "Flowering Shrub",
+      "sunlight": "full_sun",
+      "cost_price": 40,
+      "selling_price": 90,
+      "margin_pct": 55.6,
+      "stock_qty": 120,
+      "age_days": 19
+    },
+    {
+      "id": "PLT-09",
+      "name": "Ficus Panda",
+      "category": "Avenue & Topiary",
+      "sunlight": "shade",
+      "cost_price": 90,
+      "selling_price": 175,
+      "margin_pct": 48.6,
+      "stock_qty": 150,
+      "age_days": 13
+    },
+    {
+      "id": "PLT-10",
+      "name": "Dwarf Coconut (Ganga Bondam)",
+      "category": "Fruit & Palm",
+      "sunlight": "full_sun",
+      "cost_price": 145,
+      "selling_price": 260,
+      "margin_pct": 44.2,
+      "stock_qty": 160,
+      "age_days": 9
+    },
+    {
+      "id": "PLT-11",
+      "name": "Croton Petra",
+      "category": "Foliage Ornamental",
+      "sunlight": "shade",
+      "cost_price": 60,
+      "selling_price": 135,
+      "margin_pct": 55.6,
+      "stock_qty": 210,
+      "age_days": 17
+    },
+    {
+      "id": "PLT-12",
+      "name": "ZZ Plant",
+      "category": "Indoor Air Purifier",
+      "sunlight": "indoor",
+      "cost_price": 130,
+      "selling_price": 290,
+      "margin_pct": 55.2,
+      "stock_qty": 88,
+      "age_days": 8
+    },
+    {
+      "id": "PLT-13",
+      "name": "Malle (Madurai Jasmine)",
+      "category": "Fragrant Flowering",
+      "sunlight": "full_sun",
+      "cost_price": 38,
+      "selling_price": 85,
+      "margin_pct": 55.3,
+      "stock_qty": 110,
+      "age_days": 14
+    },
+    {
+      "id": "PLT-14",
+      "name": "Money Plant (Golden Pothos)",
+      "category": "Indoor Trailing",
+      "sunlight": "indoor",
+      "cost_price": 42,
+      "selling_price": 110,
+      "margin_pct": 61.8,
+      "stock_qty": 260,
+      "age_days": 7
+    },
+    {
+      "id": "PLT-15",
+      "name": "Ixora Dwarf Red",
+      "category": "Flowering Hedge",
+      "sunlight": "shade",
+      "cost_price": 48,
+      "selling_price": 105,
+      "margin_pct": 54.3,
+      "stock_qty": 190,
+      "age_days": 16
+    }
+  ],
+  "addons": [
+    {
+      "id": "ADD-01",
+      "name": "Ceramic Pot",
+      "category": "Planter",
+      "cost_price": 110,
+      "selling_price": 280,
+      "margin_pct": 60.7,
+      "stock_qty": 140
+    },
+    {
+      "id": "ADD-02",
+      "name": "Cocopeat Block",
+      "category": "Growing Media",
+      "cost_price": 65,
+      "selling_price": 160,
+      "margin_pct": 59.4,
+      "stock_qty": 210
+    },
+    {
+      "id": "ADD-03",
+      "name": "Vermicompost 5kg",
+      "category": "Organic Nutrition",
+      "cost_price": 70,
+      "selling_price": 180,
+      "margin_pct": 61.1,
+      "stock_qty": 190
+    },
+    {
+      "id": "ADD-04",
+      "name": "Neem Oil Care Kit",
+      "category": "Plant Protection",
+      "cost_price": 80,
+      "selling_price": 220,
+      "margin_pct": 63.6,
+      "stock_qty": 115
+    }
+  ],
+  "pending_orders": [
+    {
+      "order_id": "ORD-2041",
+      "buyer": "Greenfield Builders",
+      "delivery_city": "Vijayawada",
+      "distance_km": 155,
+      "items_summary": "140x Areca Palm, 60x Tecoma (Yellow Bells)",
+      "total_units": 200,
+      "order_value": 24480,
+      "estimated_profit": 10940,
+      "truck_load_pct": 48,
+      "dispatch_window": "Tomorrow 6:00 AM"
+    },
+    {
+      "order_id": "ORD-2042",
+      "buyer": "Godavari Avenue Apartments",
+      "delivery_city": "Vijayawada",
+      "distance_km": 155,
+      "items_summary": "90x Snake Plant, 35x Ceramic Pot",
+      "total_units": 125,
+      "order_value": 24380,
+      "estimated_profit": 14410,
+      "truck_load_pct": 34,
+      "dispatch_window": "Tomorrow 6:00 AM"
+    },
+    {
+      "order_id": "ORD-2043",
+      "buyer": "Rushikonda Coastal Resorts",
+      "delivery_city": "Vizag",
+      "distance_km": 195,
+      "items_summary": "120x Dwarf Coconut, 80x Bougainvillea",
+      "total_units": 200,
+      "order_value": 34680,
+      "estimated_profit": 15920,
+      "truck_load_pct": 55,
+      "dispatch_window": "Friday 5:30 AM"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Sri Satyadeva Nursery — AI Profit Copilot",
+  "description": "Agentic AI Buyer Assistant & Vendor Profit Copilot for Sri Satyadeva Nursery in Kadiyapulanka, Rajahmundry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,11 +1,20 @@
-<div align="center">
+# Sri Satyadeva Nursery — Agentic AI Prototype
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Lightweight AI Buyer Assistant & Vendor Profit Copilot for **Sri Satyadeva Nursery** (Kadiyapulanka, Rajahmundry), powered by **Gemini 2.5 Flash** function calling and `plants_sample.json`.
 
-  <h1>Built with AI Studio</h2>
+## Run Locally in 3 Steps
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+1. **Install dependencies**
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+2. **Set your Gemini API key**
+   ```bash
+   export GEMINI_API_KEY="your_gemini_api_key_here"
+   ```
 
-</div>
+3. **Launch the Streamlit app**
+   ```bash
+   streamlit run app.py
+   ```
